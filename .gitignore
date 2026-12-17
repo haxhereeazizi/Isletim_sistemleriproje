@@ -1,0 +1,15 @@
+# Derlenen dosyalar
+proje
+proje_tsan
+*.o
+
+# Test loglari
+*.log
+
+# Yedek dosyalar
+src_backup_adim7/
+
+# Gecici dosyalar
+*.swp
+*~
+.DS_Store
