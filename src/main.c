@@ -1,9 +1,11 @@
-
 #include <stdio.h>
 #include <pthread.h>
 #include "buffer.h"
 #include "worker.h"
 #include "common/utils.h"
+#include "monitor.h"
+#include "deadlock.h"
+#include "logger.h"
 
 int main(void)
 {
@@ -43,11 +45,23 @@ int main(void)
         {"C3", &bufferB, &bufferA, 2}
     };
 
-    printf("Sistem baslatildi.\n");
+    printf("Sistem baslatildi.\n");//62 ye kadar olan satırları ekledim
     printf("A tampon kapasitesi: 22\n");
     printf("B tampon kapasitesi: 12\n");
     printf("Calisma suresi: %d saniye\n\n",
            duration_seconds);
+
+    // Loglama ve izleme sistemini baslat
+    log_init("logs/test.log", 0);
+    monitor_init();
+    buffer_monitor(&bufferA, "A");
+    buffer_monitor(&bufferB, "B");
+
+    // Yapay deadlock testi (Deney 3 mantigi)
+    deadlock_set_injection("C2", bufferA.monitor_id, bufferB.monitor_id);
+    deadlock_set_injection("C3", bufferB.monitor_id, bufferA.monitor_id);
+
+    monitor_start(1);
 
     // Uretici ve tuketici thread'lerini olustur
     for (int i = 0; i < 6; i++)
@@ -83,6 +97,9 @@ int main(void)
 
     printf("Thread'ler durduruluyor...\n");
 
+    // Once izleyiciyi durdur (tamponlar kapatilmadan ONCE cagrilmali)
+    monitor_stop();
+
     // Tamponlari kapat ve bekleyenleri uyandir
     buffer_close(&bufferA);
     buffer_close(&bufferB);
@@ -102,9 +119,14 @@ int main(void)
     printf("B tamponunda kalan veri: %d/%d\n",
            bufferB.count, bufferB.capacity);
 
+    // Izleme raporunu yazdir ve log dosyasini kapat
+    monitor_print_report(duration_seconds);
+    log_close();
+    
     // Kullanilan kaynaklari temizle
     buffer_destroy(&bufferA);
     buffer_destroy(&bufferB);
+
 
     if (status == 0)
         printf("Program basariyla tamamlandi.\n");

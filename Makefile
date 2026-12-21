@@ -11,10 +11,16 @@ SRCS = src/main.c \
        src/buffer.c \
        src/producer.c \
        src/consumer.c \
+       src/monitor.c \
+       src/deadlock.c \
+       src/logger.c \
        src/common/utils.c
 
 HEADERS = src/buffer.h \
           src/worker.h \
+          src/monitor.h \
+          src/deadlock.h \
+          src/logger.h \
           src/common/utils.h
 
 .PHONY: all run clean
