@@ -23,7 +23,7 @@ HEADERS = src/buffer.h \
           src/logger.h \
           src/common/utils.h
 
-.PHONY: all run clean
+.PHONY: all run clean deney3 deney5 deneyler
 
 # Projeyi derle
 all: $(TARGET)
@@ -35,6 +35,24 @@ $(TARGET): $(SRCS) $(HEADERS)
 run: $(TARGET)
 	./$(TARGET)
 
+# --- Kilitlenme deneyleri (Kisi 2) ---
+# Yapilandirma ayristiricisi hazir olana kadar tests/deney.c kullanilir.
+LIB_SRCS = $(filter-out src/main.c,$(SRCS))
+
+deney: tests/deney.c $(LIB_SRCS) $(HEADERS)
+	$(CC) $(CFLAGS) -Isrc tests/deney.c $(LIB_SRCS) -o deney
+
+# Her deney 60 sn surer; terminal ciktisi logs/ altina da kaydedilir
+deney3: deney
+	mkdir -p logs
+	./deney 3 60 --sessiz | tee logs/experiment3_terminal.txt
+
+deney5: deney
+	mkdir -p logs
+	./deney 5 60 --sessiz | tee logs/experiment5_terminal.txt
+
+deneyler: deney3 deney5
+
 # Derlenen dosyalari temizle
 clean:
-	rm -f $(TARGET) *.o
+	rm -f $(TARGET) deney *.o

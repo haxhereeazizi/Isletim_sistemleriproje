@@ -5,6 +5,7 @@
 #include <stdarg.h>
 #include <stdio.h>
 #include <string.h>
+#include <sys/stat.h>
 #include <time.h>
 
 // log_mutex tutulurken baska hicbir kilit alinmaz; dongusel beklemeye katilmaz
@@ -21,6 +22,17 @@ int log_init(const char *path, int quiet)
 
     if (path != NULL)
     {
+        // "logs/x.log" gibi bir yolda dizin yoksa once olustur
+        // (dizin zaten varsa mkdir hata verir, bu normal ve onemsizdir)
+        char directory[128];
+        const char *slash = strrchr(path, '/');
+        if (slash != NULL && (size_t)(slash - path) < sizeof(directory))
+        {
+            memcpy(directory, path, slash - path);
+            directory[slash - path] = '\0';
+            mkdir(directory, 0755);
+        }
+
         log_file = fopen(path, "w");
         if (log_file == NULL)
         {

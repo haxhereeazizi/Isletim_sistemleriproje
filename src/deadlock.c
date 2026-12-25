@@ -148,7 +148,8 @@ void deadlock_report(const SystemState *s, const DeadlockResult *result)
 // Is parcaciklari olusturulmadan ONCE cagrilmalidir.
 void deadlock_set_injection(const char *thread_name, int first, int second)
 {
-    if (injection_count >= MAX_THREADS || first == second)
+    if (injection_count >= MAX_THREADS || first == second ||
+        first < 0 || second < 0)
         return;
     Injection *in = &injections[injection_count++];
     snprintf(in->name, NAME_LEN, "%s", thread_name);

@@ -9,6 +9,14 @@ void *consumer(void *arg)
 {
     WorkerConfig *config = (WorkerConfig *)arg;
 
+    // Tuketici icin giris tamponu zorunludur
+    if (config->input == NULL)
+    {
+        fprintf(stderr, "[%s] Hata: giris tamponu tanimli degil\n",
+                config->id);
+        return NULL;
+    }
+
     // Izleyiciye kayit: giris tamponu ve (hibrit tuketiciyse) cikis tamponu kaynak numaralari bildirilir
     monitor_register_thread(config->id, config->input->monitor_id,
                             config->output ? config->output->monitor_id : -1);

@@ -1,0 +1,1856 @@
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.50 s on Mutex B
+[BLOCKED] C1 blocked for 0.51 s on Mutex A
+[BLOCKED] C5 blocked for 0.51 s on Mutex A
+[BLOCKED] P1 blocked for 0.55 s on Mutex A
+[BLOCKED] P3 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.55 s on buffer A
+[BLOCKED] C3 blocked for 0.55 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.50 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.55 s on Mutex A
+[BLOCKED] C1 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.50 s on Mutex B
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.51 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] C1 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.51 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.55 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.55 s on Mutex A
+[BLOCKED] C5 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.50 s on buffer A
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.50 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.50 s on buffer A
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.50 s on Mutex B
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.55 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.55 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.55 s on Mutex B
+[BLOCKED] P2 blocked for 0.55 s on Mutex B
+[BLOCKED] C5 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[BLOCKED] C1 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.53 s on Mutex A
+[BLOCKED] P3 blocked for 0.53 s on Mutex A
+[BLOCKED] C2 blocked for 0.53 s on Mutex B
+[BLOCKED] C3 blocked for 0.54 s on buffer A
+[BLOCKED] C1 blocked for 0.53 s on Mutex A
+[BLOCKED] C5 blocked for 0.53 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.50 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.50 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.55 s on Mutex B
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.50 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.51 s on buffer B
+[BLOCKED] C1 blocked for 0.50 s on Mutex B
+[BLOCKED] C3 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.55 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[BLOCKED] C2 blocked for 0.55 s on buffer A
+[BLOCKED] C1 blocked for 0.55 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.55 s on Mutex B
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.55 s on Mutex A
+[BLOCKED] C4 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P4 blocked for 0.54 s on Mutex B
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex B
+[BLOCKED] P2 blocked for 0.55 s on Mutex A
+[BLOCKED] C5 blocked for 0.53 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P4 blocked for 0.54 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.54 s on buffer A
+[BLOCKED] C3 blocked for 0.53 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.55 s on Mutex A
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.50 s on Mutex B
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.53 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.55 s on Mutex B
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] C1 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] C2 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.50 s on Mutex B
+[BLOCKED] C1 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.51 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.50 s on Mutex B
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C4 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.54 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.55 s on Mutex A
+[BLOCKED] P2 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.51 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[BLOCKED] C5 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.54 s on Mutex B
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[BLOCKED] C1 blocked for 0.55 s on Mutex B
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.55 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.54 s on Mutex B
+[BLOCKED] C3 blocked for 0.55 s on buffer A
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.55 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C1 blocked for 0.50 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.55 s on buffer A
+[BLOCKED] C4 blocked for 0.53 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.50 s on buffer A
+[BLOCKED] C1 blocked for 0.50 s on buffer A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.50 s on buffer A
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.51 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.50 s on Mutex A
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.55 s on Mutex A
+[BLOCKED] P3 blocked for 0.55 s on Mutex A
+[BLOCKED] C3 blocked for 0.55 s on Mutex A
+[BLOCKED] C4 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.54 s on buffer A
+[BLOCKED] C5 blocked for 0.53 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.50 s on Mutex B
+[BLOCKED] C3 blocked for 0.50 s on buffer A
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[BLOCKED] C1 blocked for 0.55 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.50 s on buffer A
+[BLOCKED] C3 blocked for 0.55 s on Mutex B
+[BLOCKED] P2 blocked for 0.54 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.50 s on buffer A
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[BLOCKED] C4 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.50 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.51 s on Mutex B
+[BLOCKED] P1 blocked for 0.55 s on Mutex A
+[BLOCKED] P3 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.55 s on buffer A
+[BLOCKED] P2 blocked for 0.55 s on Mutex B
+[BLOCKED] C5 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.54 s on Mutex A
+[BLOCKED] P3 blocked for 0.55 s on Mutex B
+[BLOCKED] C1 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C2 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C5 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C5
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P3 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P2
+[DEADLOCK]   P2 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] C5 blocked for 0.54 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P1 blocked for 0.53 s on Mutex A
+[BLOCKED] C2 blocked for 0.55 s on Mutex A
+[BLOCKED] C1 blocked for 0.54 s on Mutex B
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[BLOCKED] P2 blocked for 0.55 s on Mutex A
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C1 waits for Mutex B held by C4
+[DEADLOCK]   C4 waits for Mutex A held by C1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   P1 waits for Mutex B held by P4
+[DEADLOCK]   P4 waits for Mutex A held by P1
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[DEADLOCK] Circular wait detected!
+[DEADLOCK]   C3 waits for Mutex B held by C2
+[DEADLOCK]   C2 waits for Mutex A held by C3
+[DEADLOCK]   blocked threads: P1 P3 C2 C3 C4 P2 P4 C1 C5
+[C3] Durduruldu. Toplam tuketim: 26 | Toplam uretim: 0
+[P2] Durduruldu. Toplam uretim: 69
+[C2] Durduruldu. Toplam tuketim: 53 | Toplam uretim: 0
+[C4] Durduruldu. Toplam tuketim: 137 | Toplam uretim: 0
+[P1] Durduruldu. Toplam uretim: 37
+[C1] Durduruldu. Toplam tuketim: 27 | Toplam uretim: 0
+[P4] Durduruldu. Toplam uretim: 140
+[C5] Durduruldu. Toplam tuketim: 37 | Toplam uretim: 0
+[P3] Durduruldu. Toplam uretim: 38
+
+========== IZLEME RAPORU ==========
+Thread    uretim   tuketim  mutex bek.(s) tampon bek.(s)
+P1            37         0         59.547          0.000
+P3            38         0         58.022          1.523
+C2             0        53         44.013         15.313
+C3             0        26         50.575          9.107
+C4             0       137         57.149          1.069
+P2            69         0         59.104          0.000
+P4           140         0         56.049          2.125
+C1             0        27         48.258         11.440
+C5             0        37         59.258          0.308
+Mutex A cekisme sayisi: 692
+Mutex B cekisme sayisi: 570
+Toplam uretim: 284 | Toplam tuketim: 280
+Verim: 4.7 tuketim/sn
+Ortalama bekleme: 398.55 ms
+Is parcacigi basina ortalama bloke suresi: 59.21 s
+Kilitlenme sayisi: 394 (6.57 /sn) | Kurtarma: 394

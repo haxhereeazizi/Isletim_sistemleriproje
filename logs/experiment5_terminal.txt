@@ -1,0 +1,34 @@
+[C10] Durduruldu. Toplam tuketim: 595 | Toplam uretim: 0
+[C1] Durduruldu. Toplam tuketim: 595 | Toplam uretim: 595
+[C2] Durduruldu. Toplam tuketim: 595 | Toplam uretim: 595
+[C9] Durduruldu. Toplam tuketim: 595 | Toplam uretim: 0
+[C8] Durduruldu. Toplam tuketim: 198 | Toplam uretim: 198
+[C4] Durduruldu. Toplam tuketim: 198 | Toplam uretim: 198
+[C3] Durduruldu. Toplam tuketim: 199 | Toplam uretim: 199
+[C7] Durduruldu. Toplam tuketim: 198 | Toplam uretim: 198
+[C6] Durduruldu. Toplam tuketim: 199 | Toplam uretim: 199
+[C5] Durduruldu. Toplam tuketim: 198 | Toplam uretim: 198
+[P2] Durduruldu. Toplam uretim: 595
+[P1] Durduruldu. Toplam uretim: 595
+
+========== IZLEME RAPORU ==========
+Thread    uretim   tuketim  mutex bek.(s) tampon bek.(s)
+P1           595         0          0.028          0.000
+P2           595         0          0.027          0.000
+C1           595       595          0.030         53.620
+C2           595       595          0.029         53.613
+C3           199       199          0.007         57.872
+C6           199       199          0.010         57.869
+C8           198       198          0.010         57.889
+C9             0       595          0.014         53.675
+C4           198       198          0.008         57.892
+C5           198       198          0.006         57.889
+C10            0       595          0.012         53.678
+C7           198       198          0.010         57.883
+Mutex A cekisme sayisi: 862
+Mutex B cekisme sayisi: 333
+Toplam uretim: 3570 | Toplam tuketim: 3570
+Verim: 59.5 tuketim/sn
+Ortalama bekleme: 117.71 ms
+Is parcacigi basina ortalama bloke suresi: 46.84 s
+Kilitlenme sayisi: 0 (0.00 /sn) | Kurtarma: 0

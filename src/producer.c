@@ -10,6 +10,14 @@ void *producer(void *arg)
 {
     WorkerConfig *config = (WorkerConfig *)arg;
 
+    // Uretici icin cikis tamponu zorunludur
+    if (config->output == NULL)
+    {
+        fprintf(stderr, "[%s] Hata: cikis tamponu tanimli degil\n",
+                config->id);
+        return NULL;
+    }
+
     // Izleyiciye kayit: bu thread hangi tampona uretiyor
     monitor_register_thread(config->id, -1, config->output->monitor_id);
 

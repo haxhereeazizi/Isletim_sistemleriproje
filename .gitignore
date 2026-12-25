@@ -5,6 +5,9 @@ proje_tsan
 
 # Test loglari
 *.log
+!logs/*.log
+logs/proje.log
+deney
 
 # Yedek dosyalar
 src_backup_adim7/
