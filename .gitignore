@@ -16,3 +16,10 @@ src_backup_adim7/
 *.swp
 *~
 .DS_Store
+
+# Yeni deneylerin buyuk ham loglari depoya eklenmez
+logs/experiment1.log
+logs/experiment2.log
+logs/experiment4.log
+logs/ornek.log
+logs/experiment5x.log

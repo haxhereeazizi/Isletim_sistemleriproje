@@ -1,0 +1,503 @@
+### Ornek calistirma (make run) - cikti uzun oldugu icin ilk 150 satir ve ozet raporlar ###
+Sistem baslatiliyor. Calisma suresi: 20 saniye
+  Tampon A, kapasite 22
+  Tampon B, kapasite 12
+  P1   P1 -> A  (2 ms)
+  P2   P2 -> A  (3 ms)
+  P3   P3 -> B  (2 ms)
+  C1   A -> C1  (2 ms)
+  C2   B -> C2  (3 ms)
+  C3   B -> C3 -> A  (2 ms)
+
+[LOCK] C1 acquired Mutex A
+[WAIT] C1 waiting on buffer A (empty), releases Mutex A
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C3 acquired Mutex B
+[WAIT] C3 waiting on buffer B (empty), releases Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 1 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] C2 consumed item 1 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 1 (buffer 1/22)
+[LOCK] P1 released Mutex A
+[INFO] C1 consumed item 1 (buffer 0/22)
+[LOCK] C1 released Mutex A
+[LOCK] P2 acquired Mutex A
+[INFO] P2 produced item 1 (buffer 1/22)
+[LOCK] P2 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 2 (buffer 1/12)
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 2 (buffer 2/22)
+[LOCK] P1 released Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 1 (buffer 1/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 released Mutex B
+[INFO] C3 consumed item 2 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 2 (buffer 0/22)
+[LOCK] C1 released Mutex A
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 3 (buffer 1/22)
+[LOCK] P1 released Mutex A
+[LOCK] P2 acquired Mutex A
+[INFO] P2 produced item 2 (buffer 2/22)
+[LOCK] P2 released Mutex A
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 4 (buffer 3/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[WAIT] C3 waiting on buffer B (empty), releases Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 3 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] C2 consumed item 3 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 4 (buffer 4/22)
+[LOCK] P1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 4 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] C3 consumed item 4 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 3 (buffer 3/22)
+[LOCK] C1 released Mutex A
+[LOCK] P2 acquired Mutex A
+[INFO] P2 produced item 3 (buffer 4/22)
+[LOCK] P2 released Mutex A
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 5 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 8 (buffer 5/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 5 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 2 (buffer 4/22)
+[LOCK] C1 released Mutex A
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 5 (buffer 5/22)
+[LOCK] P1 released Mutex A
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] P2 acquired Mutex A
+[INFO] P2 produced item 4 (buffer 6/22)
+[LOCK] P2 released Mutex A
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 6 (buffer 7/22)
+[LOCK] P1 released Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 4 (buffer 6/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 6 (buffer 1/12)
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 10 (buffer 7/22)
+[LOCK] C3 released Mutex A
+[WAIT] C3 waiting for Mutex B
+[LOCK] P3 released Mutex B
+[INFO] C2 consumed item 6 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] C3 acquired Mutex B
+[WAIT] C3 waiting on buffer B (empty), releases Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 7 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 7 (buffer 8/22)
+[LOCK] P1 released Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 4 (buffer 7/22)
+[LOCK] C1 released Mutex A
+[INFO] C3 consumed item 7 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] P2 acquired Mutex A
+[INFO] P2 produced item 5 (buffer 8/22)
+[LOCK] P2 released Mutex A
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 14 (buffer 9/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[WAIT] C3 waiting on buffer B (empty), releases Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 3 (buffer 8/22)
+[LOCK] C1 released Mutex A
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 8 (buffer 9/22)
+[LOCK] P1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 8 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] C2 consumed item 8 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] P2 acquired Mutex A
+[INFO] P2 produced item 6 (buffer 10/22)
+[LOCK] P2 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 9 (buffer 1/12)
+
+[... ara satirlar kisaltildi ...]
+
+Thread'ler durduruluyor...
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 806 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 426 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] P2 produced item 263 (buffer 22/22)
+[LOCK] P2 released Mutex A
+[INFO] C3 consumed item 426 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 808 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 427 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 852 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 427 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] P2 acquired Mutex A
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 810 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 428 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 854 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 428 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C3 acquired Mutex A
+[WAIT] C3 waiting on buffer A (full), releases Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 429 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] C2 consumed item 429 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 812 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[INFO] P2 produced item 264 (buffer 22/22)
+[LOCK] P2 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 430 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 259 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[INFO] P1 produced item 302 (buffer 22/22)
+[LOCK] P1 released Mutex A
+[LOCK] C2 acquired Mutex B
+[INFO] C2 consumed item 430 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] P2 acquired Mutex A
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[LOCK] P1 acquired Mutex A
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 298 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[INFO] C3 produced item 856 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[WAIT] C3 waiting on buffer B (empty), releases Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 431 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] C3 consumed item 431 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 432 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 814 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 862 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 432 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C3 acquired Mutex A
+[WAIT] C3 waiting on buffer A (full), releases Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 820 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 433 (buffer 1/12)
+[INFO] P1 produced item 303 (buffer 22/22)
+[LOCK] P1 released Mutex A
+[LOCK] P3 released Mutex B
+[INFO] C2 consumed item 433 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 299 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P1 acquired Mutex A
+[INFO] P1 produced item 304 (buffer 22/22)
+[LOCK] P1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 434 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[LOCK] C2 acquired Mutex B
+[INFO] C2 consumed item 434 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 435 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] P1 acquired Mutex A
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 260 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[INFO] C3 produced item 864 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 435 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 822 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[INFO] P2 produced item 265 (buffer 22/22)
+[LOCK] P2 released Mutex A
+[LOCK] C3 acquired Mutex A
+[WAIT] C3 waiting on buffer A (full), releases Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 436 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] C2 consumed item 436 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 300 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 437 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] P1 produced item 305 (buffer 22/22)
+[LOCK] P1 released Mutex A
+[LOCK] P2 acquired Mutex A
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[LOCK] C2 acquired Mutex B
+[INFO] C2 consumed item 437 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] P1 acquired Mutex A
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 438 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 261 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[INFO] C3 produced item 870 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 438 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 828 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 439 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 876 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 439 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 834 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 440 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 878 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 440 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 262 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 441 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 880 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 441 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 301 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 442 (buffer 1/12)
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 882 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[WAIT] C3 waiting for Mutex B
+[LOCK] P3 released Mutex B
+[INFO] C2 consumed item 442 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] C3 acquired Mutex B
+[WAIT] C3 waiting on buffer B (empty), releases Mutex B
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 838 (buffer 21/22)
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 443 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[INFO] C3 consumed item 443 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C1 released Mutex A
+[INFO] P2 produced item 266 (buffer 22/22)
+[LOCK] P2 released Mutex A
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 444 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C3 acquired Mutex A
+[WAIT] C3 waiting on buffer A (full), releases Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 842 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[INFO] P1 produced item 306 (buffer 22/22)
+[LOCK] P1 released Mutex A
+[INFO] C2 consumed item 444 (buffer 0/12)
+[LOCK] C2 released Mutex B
+[LOCK] P2 acquired Mutex A
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 445 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] P1 acquired Mutex A
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 844 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[INFO] C3 produced item 886 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 445 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[LOCK] C2 acquired Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 446 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 846 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 890 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 446 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[WAIT] P2 waiting on buffer A (full), releases Mutex A
+[LOCK] P3 acquired Mutex B
+[INFO] P3 produced item 447 (buffer 1/12)
+[LOCK] P3 released Mutex B
+[LOCK] C1 acquired Mutex A
+[INFO] C1 consumed item 848 (buffer 21/22)
+[LOCK] C1 released Mutex A
+[LOCK] C3 acquired Mutex A
+[INFO] C3 produced item 892 (buffer 22/22)
+[LOCK] C3 released Mutex A
+[LOCK] C3 acquired Mutex B
+[INFO] C3 consumed item 447 (buffer 0/12)
+[LOCK] C3 released Mutex B
+[WAIT] C2 waiting on buffer B (empty), releases Mutex B
+[WAIT] P1 waiting on buffer A (full), releases Mutex A
+[LOCK] P2 released Mutex A
+[P2] Durduruldu. Toplam uretim: 2266
+[LOCK] P1 released Mutex A
+[P1] Durduruldu. Toplam uretim: 3306
+[LOCK] C2 released Mutex B
+[C2] Durduruldu. Toplam tuketim: 5550 | Toplam uretim: 0
+[LOCK] P3 acquired Mutex B
+[LOCK] P3 released Mutex B
+[P3] Durduruldu. Toplam uretim: 9447
+[LOCK] C1 acquired Mutex A
+[LOCK] C1 released Mutex A
+[C1] Durduruldu. Toplam tuketim: 9446 | Toplam uretim: 0
+[LOCK] C3 acquired Mutex A
+[LOCK] C3 released Mutex A
+[C3] Durduruldu. Toplam tuketim: 3897 | Toplam uretim: 3896
+
+========== SON DURUM ==========
+A tamponunda kalan veri: 22/22
+B tamponunda kalan veri: 0/12
+
+========== IZLEME RAPORU ==========
+Thread    uretim   tuketim  mutex bek.(s) tampon bek.(s)
+P1          3306         0          0.004         13.055
+P2          2266         0          0.000         12.984
+P3          9447         0          0.000          0.000
+C1             0      9446          0.000          0.002
+C2             0      5550          0.000          2.701
+C3          3896      3897          0.007         11.824
+Mutex A cekisme sayisi: 565
+Mutex B cekisme sayisi: 60
+Toplam uretim: 18915 | Toplam tuketim: 18893
+Verim: 944.6 tuketim/sn
+Ortalama bekleme: 2.96 ms
+Is parcacigi basina ortalama bloke suresi: 6.76 s
+Kilitlenme sayisi: 0 (0.00 /sn) | Kurtarma: 0
+
+========== PERFORMANS ANALIZI ==========
+Olculen sure                  : 20.00 s
+Uretilen / tuketilen oge      : 18915 / 18893
+Verim (throughput)            : 944.6 oge/s
+Ortalama bekleme suresi       : 2.96 ms
+Ort. bloke suresi (thread)    : 6.76 s (%33.8)
+Toplam mutex / tampon bekleme : 0.01 s / 40.57 s
+CPU kullanimi (tek cekirdek)  : %2.5
+Kilitlenme sikligi            : 0 (0.00 /s)

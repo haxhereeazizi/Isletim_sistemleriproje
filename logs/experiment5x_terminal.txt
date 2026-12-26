@@ -1,0 +1,42 @@
+[DEADLOCK] Resource deadlock detected (buffer wait)!
+[DEADLOCK]   blocked threads: P1 P2 C1 C2 C3 C4 C5 C6 C7 C8
+[BLOCKED] P2 blocked for 0.53 s on buffer A
+[BLOCKED] C3 blocked for 0.51 s on buffer A
+[BLOCKED] C4 blocked for 0.52 s on buffer A
+[BLOCKED] C5 blocked for 0.53 s on buffer A
+[BLOCKED] C6 blocked for 0.51 s on buffer A
+[BLOCKED] C7 blocked for 0.52 s on buffer A
+[BLOCKED] P1 blocked for 0.55 s on buffer A
+[BLOCKED] C1 blocked for 0.55 s on buffer B
+[BLOCKED] C2 blocked for 0.55 s on buffer B
+[BLOCKED] C8 blocked for 0.55 s on buffer A
+[P2] Durduruldu. Toplam uretim: 9
+[C7] Durduruldu. Toplam tuketim: 5 | Toplam uretim: 4
+[C4] Durduruldu. Toplam tuketim: 5 | Toplam uretim: 4
+[C6] Durduruldu. Toplam tuketim: 5 | Toplam uretim: 4
+[C1] Durduruldu. Toplam tuketim: 19 | Toplam uretim: 18
+[C3] Durduruldu. Toplam tuketim: 6 | Toplam uretim: 5
+[C2] Durduruldu. Toplam tuketim: 19 | Toplam uretim: 18
+[C8] Durduruldu. Toplam tuketim: 6 | Toplam uretim: 5
+[C5] Durduruldu. Toplam tuketim: 4 | Toplam uretim: 3
+[P1] Durduruldu. Toplam uretim: 9
+
+========== IZLEME RAPORU ==========
+Thread    uretim   tuketim  mutex bek.(s) tampon bek.(s)
+P1             9         0          0.000         59.930
+P2             9         0          0.000         59.930
+C1            18        19          0.000         59.838
+C2            18        19          0.000         59.839
+C3             5         6          0.000         59.971
+C4             4         5          0.000         59.981
+C5             3         4          0.000         59.991
+C6             4         5          0.000         59.981
+C7             4         5          0.000         59.981
+C8             5         6          0.000         59.971
+Mutex A cekisme sayisi: 6
+Mutex B cekisme sayisi: 2
+Toplam uretim: 79 | Toplam tuketim: 69
+Verim: 1.1 tuketim/sn
+Ortalama bekleme: 8687.15 ms
+Is parcacigi basina ortalama bloke suresi: 59.94 s
+Kilitlenme sayisi: 1 (0.02 /sn) | Kurtarma: 0

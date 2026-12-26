@@ -1,0 +1,6 @@
+deney,sure_s,uretim,tuketim,verim,ort_bekleme_ms,ort_bloke_s,bloke_yuzde,mutex_bekleme_s,tampon_bekleme_s,cpu_yuzde,kilitlenme,kilitlenme_hz
+experiment1,60.00,11812,11812,196.9,0.02,0.04,0.1,0.00,0.17,0.5,0,0.00
+experiment2,60.00,58990,58990,983.2,0.07,0.20,0.3,2.43,1.56,1.9,0,0.00
+experiment3,60.00,312,310,5.2,357.39,59.17,98.6,482.79,49.72,0.6,398,6.63
+experiment4,60.00,4784,4784,79.7,89.62,39.42,65.7,0.04,551.85,0.4,0,0.00
+experiment5,60.00,3588,3588,59.8,154.98,46.96,78.3,0.00,563.50,0.3,0,0.00

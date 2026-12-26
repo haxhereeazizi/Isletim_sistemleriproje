@@ -1,34 +1,66 @@
-[C10] Durduruldu. Toplam tuketim: 595 | Toplam uretim: 0
-[C1] Durduruldu. Toplam tuketim: 595 | Toplam uretim: 595
-[C2] Durduruldu. Toplam tuketim: 595 | Toplam uretim: 595
-[C9] Durduruldu. Toplam tuketim: 595 | Toplam uretim: 0
-[C8] Durduruldu. Toplam tuketim: 198 | Toplam uretim: 198
-[C4] Durduruldu. Toplam tuketim: 198 | Toplam uretim: 198
-[C3] Durduruldu. Toplam tuketim: 199 | Toplam uretim: 199
-[C7] Durduruldu. Toplam tuketim: 198 | Toplam uretim: 198
+Sistem baslatiliyor. Calisma suresi: 60 saniye
+  Tampon A, kapasite 5
+  Tampon B, kapasite 5
+  P1   P1 -> A  (100 ms)
+  P2   P2 -> A  (100 ms)
+  C1   A -> C1 -> B  (10 ms)
+  C2   A -> C2 -> B  (10 ms)
+  C3   B -> C3 -> A  (10 ms)
+  C4   B -> C4 -> A  (10 ms)
+  C5   B -> C5 -> A  (10 ms)
+  C6   B -> C6 -> A  (10 ms)
+  C7   B -> C7 -> A  (10 ms)
+  C8   B -> C8 -> A  (10 ms)
+  C9   A -> C9  (10 ms)
+  C10  A -> C10  (10 ms)
+
+
+Thread'ler durduruluyor...
+[C9] Durduruldu. Toplam tuketim: 598 | Toplam uretim: 0
+[C10] Durduruldu. Toplam tuketim: 598 | Toplam uretim: 0
+[C1] Durduruldu. Toplam tuketim: 598 | Toplam uretim: 598
+[C2] Durduruldu. Toplam tuketim: 598 | Toplam uretim: 598
+[C7] Durduruldu. Toplam tuketim: 199 | Toplam uretim: 199
+[C3] Durduruldu. Toplam tuketim: 200 | Toplam uretim: 200
+[C4] Durduruldu. Toplam tuketim: 200 | Toplam uretim: 200
+[C8] Durduruldu. Toplam tuketim: 199 | Toplam uretim: 199
+[C5] Durduruldu. Toplam tuketim: 199 | Toplam uretim: 199
 [C6] Durduruldu. Toplam tuketim: 199 | Toplam uretim: 199
-[C5] Durduruldu. Toplam tuketim: 198 | Toplam uretim: 198
-[P2] Durduruldu. Toplam uretim: 595
-[P1] Durduruldu. Toplam uretim: 595
+[P2] Durduruldu. Toplam uretim: 598
+[P1] Durduruldu. Toplam uretim: 598
+
+========== SON DURUM ==========
+A tamponunda kalan veri: 0/5
+B tamponunda kalan veri: 0/5
 
 ========== IZLEME RAPORU ==========
 Thread    uretim   tuketim  mutex bek.(s) tampon bek.(s)
-P1           595         0          0.028          0.000
-P2           595         0          0.027          0.000
-C1           595       595          0.030         53.620
-C2           595       595          0.029         53.613
-C3           199       199          0.007         57.872
-C6           199       199          0.010         57.869
-C8           198       198          0.010         57.889
-C9             0       595          0.014         53.675
-C4           198       198          0.008         57.892
-C5           198       198          0.006         57.889
-C10            0       595          0.012         53.678
-C7           198       198          0.010         57.883
-Mutex A cekisme sayisi: 862
-Mutex B cekisme sayisi: 333
-Toplam uretim: 3570 | Toplam tuketim: 3570
-Verim: 59.5 tuketim/sn
-Ortalama bekleme: 117.71 ms
-Is parcacigi basina ortalama bloke suresi: 46.84 s
+P1           598         0          0.000          0.000
+P2           598         0          0.000          0.000
+C1           598       598          0.000         53.909
+C2           598       598          0.000         53.909
+C3           200       200          0.000         57.967
+C4           200       200          0.000         57.967
+C5           199       199          0.000         57.977
+C6           199       199          0.000         57.977
+C7           199       199          0.000         57.977
+C8           199       199          0.000         57.976
+C9             0       598          0.000         53.919
+C10            0       598          0.000         53.919
+Mutex A cekisme sayisi: 23
+Mutex B cekisme sayisi: 15
+Toplam uretim: 3588 | Toplam tuketim: 3588
+Verim: 59.8 tuketim/sn
+Ortalama bekleme: 154.98 ms
+Is parcacigi basina ortalama bloke suresi: 46.96 s
 Kilitlenme sayisi: 0 (0.00 /sn) | Kurtarma: 0
+
+========== PERFORMANS ANALIZI ==========
+Olculen sure                  : 60.00 s
+Uretilen / tuketilen oge      : 3588 / 3588
+Verim (throughput)            : 59.8 oge/s
+Ortalama bekleme suresi       : 154.98 ms
+Ort. bloke suresi (thread)    : 46.96 s (%78.3)
+Toplam mutex / tampon bekleme : 0.00 s / 563.50 s
+CPU kullanimi (tek cekirdek)  : %0.3
+Kilitlenme sikligi            : 0 (0.00 /s)

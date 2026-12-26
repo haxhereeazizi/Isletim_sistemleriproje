@@ -1,135 +1,236 @@
+// Ana program (Kisi 3): yapilandirmayi okur, tamponlari ve is parcaciklarini
+// kurar, belirtilen sure calistirir ve sonuclari raporlar.
+
+#define _POSIX_C_SOURCE 200809L
+
 #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 #include <pthread.h>
+#include <sys/resource.h>
+#include <time.h>
 #include "buffer.h"
 #include "worker.h"
+#include "config.h"
+#include "performance.h"
 #include "common/utils.h"
 #include "monitor.h"
 #include "deadlock.h"
 #include "logger.h"
 
-int main(void)
+// Komut satiri secenekleri
+typedef struct
 {
-    Buffer bufferA;
-    Buffer bufferB;
+    const char *config_path;
+    const char *log_path; // NULL: logs/<yapilandirma adi>.log
+    const char *csv_path; // NULL: CSV yazilmaz
+    int quiet;
+    int recover;
+} Options;
 
-    pthread_t threads[6];
+static void print_usage(const char *program)
+{
+    fprintf(stderr,
+            "Kullanim: %s <yapilandirma> [secenekler]\n"
+            "  --sessiz        terminale yalnizca onemli olaylari yazar\n"
+            "  --kurtarma-yok  kilitlenme tespit edilir ama cozulmez\n"
+            "  --log DOSYA     log dosyasinin yolu\n"
+            "  --csv DOSYA     performans sonuclarini CSV'ye ekler\n",
+            program);
+}
 
-    int duration_seconds =60;
-    int created = 0;
-    int status = 0;
+static int parse_options(int argc, char **argv, Options *o)
+{
+    *o = (Options){NULL, NULL, NULL, 0, 1};
 
-    // A tamponunu olustur
-    if (buffer_init(&bufferA, 22) != 0)
+    for (int i = 1; i < argc; i++)
     {
-        fprintf(stderr, "A tamponu olusturulamadi!\n");
-        return 1;
+        if (strcmp(argv[i], "--sessiz") == 0)
+            o->quiet = 1;
+        else if (strcmp(argv[i], "--kurtarma-yok") == 0)
+            o->recover = 0;
+        else if (strcmp(argv[i], "--log") == 0 && i + 1 < argc)
+            o->log_path = argv[++i];
+        else if (strcmp(argv[i], "--csv") == 0 && i + 1 < argc)
+            o->csv_path = argv[++i];
+        else if (argv[i][0] != '-' && o->config_path == NULL)
+            o->config_path = argv[i];
+        else
+            return -1;
     }
+    return o->config_path != NULL ? 0 : -1;
+}
 
-    // B tamponunu olustur
-    if (buffer_init(&bufferB, 12) != 0)
+// "configs/experiment1.txt" yolundan "experiment1" adini cikarir
+static void config_label(const char *path, char *label, size_t size)
+{
+    const char *slash = strrchr(path, '/');
+    snprintf(label, size, "%s", slash != NULL ? slash + 1 : path);
+    char *dot = strrchr(label, '.');
+    if (dot != NULL && dot != label)
+        *dot = '\0';
+}
+
+static double now_seconds(void)
+{
+    struct timespec ts;
+    clock_gettime(CLOCK_MONOTONIC, &ts);
+    return ts.tv_sec + ts.tv_nsec / 1e9;
+}
+
+// Surecin o ana kadar harcadigi toplam CPU zamani (sn)
+static double cpu_seconds(void)
+{
+    struct rusage usage;
+    if (getrusage(RUSAGE_SELF, &usage) != 0)
+        return 0;
+    return usage.ru_utime.tv_sec + usage.ru_stime.tv_sec +
+           (usage.ru_utime.tv_usec + usage.ru_stime.tv_usec) / 1e6;
+}
+
+static void print_config(const Config *c)
+{
+    printf("Sistem baslatiliyor. Calisma suresi: %d saniye\n",
+           c->duration_seconds);
+    for (int i = 0; i < c->buffer_count; i++)
+        printf("  Tampon %s, kapasite %d\n",
+               c->buffers[i].name, c->buffers[i].capacity);
+    for (int i = 0; i < c->thread_count; i++)
     {
-        fprintf(stderr, "B tamponu olusturulamadi!\n");
-        buffer_destroy(&bufferA);
-        return 1;
+        const ThreadSpec *t = &c->threads[i];
+        printf("  %-4s %s%s%s%s%s  (%d ms)\n", t->id,
+               t->input >= 0 ? c->buffers[t->input].name : "",
+               t->input >= 0 ? " -> " : "", t->id,
+               t->output >= 0 ? " -> " : "",
+               t->output >= 0 ? c->buffers[t->output].name : "",
+               t->interval_ms);
     }
+    printf("\n");
+    fflush(stdout);
+}
 
-    // Is parcaciklarinin yapilandirmalari
-    WorkerConfig configs[6] =
+int main(int argc, char **argv)
+{
+    // Buyuk diziler yiginda yer kaplamasin diye static tanimlanir
+    static Config config;
+    static Buffer buffers[MAX_RESOURCES];
+    static WorkerConfig workers[MAX_THREADS];
+    static pthread_t threads[MAX_THREADS];
+
+    Options options;
+    if (parse_options(argc, argv, &options) != 0)
     {
-        {"P1", NULL, &bufferA, 2},
-        {"P2", NULL, &bufferA, 3},
-        {"P3", NULL, &bufferB, 2},
+        print_usage(argv[0]);
+        return EXIT_FAILURE;
+    }
+    if (config_load(options.config_path, &config) != 0)
+        return EXIT_FAILURE;
 
-        {"C1", &bufferA, NULL, 2},
-        {"C2", &bufferB, NULL, 3},
-        {"C3", &bufferB, &bufferA, 2}
-    };
+    char label[64], default_log[128];
+    config_label(options.config_path, label, sizeof(label));
+    snprintf(default_log, sizeof(default_log), "logs/%s.log", label);
 
-    printf("Sistem baslatildi.\n");
-    printf("A tampon kapasitesi: 22\n");
-    printf("B tampon kapasitesi: 12\n");
-    printf("Calisma suresi: %d saniye\n\n",
-           duration_seconds);
-
-    // Loglama ve izleme sistemini baslat
     // Log dosyasi acilamazsa program yalnizca terminal ciktisiyla devam eder
-    if (log_init("logs/proje.log", 0) != 0)
+    const char *log_path = options.log_path ? options.log_path : default_log;
+    if (log_init(log_path, options.quiet) != 0)
         fprintf(stderr, "Uyari: log dosyasi acilamadi\n");
     monitor_init();
-    buffer_monitor(&bufferA, "A");
-    buffer_monitor(&bufferB, "B");
 
-    // NOT: Yapay kilitlenme (Deney 3) burada KURULMAZ; normal calistirmada
-    // kilitlenme olmamalidir. Deney 3 icin: make deney3
+    int status = EXIT_SUCCESS;
+    int ready = 0;   // basariyla olusturulan tampon sayisi
+    int created = 0; // basariyla olusturulan thread sayisi
 
-    monitor_start(1);
-
-    // Uretici ve tuketici thread'lerini olustur
-    for (int i = 0; i < 6; i++)
+    for (; ready < config.buffer_count; ready++)
     {
-        void *(*function)(void *);
-
-        if (i < 3)
-            function = producer;
-        else
-            function = consumer;
-
-        if (pthread_create(&threads[i], NULL,
-                           function, &configs[i]) != 0)
+        if (buffer_init(&buffers[ready], config.buffers[ready].capacity) != 0)
         {
-            fprintf(stderr,
-                    "Thread olusturulamadi: %s\n",
-                    configs[i].id);
+            fprintf(stderr, "%s tamponu olusturulamadi\n",
+                    config.buffers[ready].name);
+            status = EXIT_FAILURE;
+            goto cleanup;
+        }
+        buffer_monitor(&buffers[ready], config.buffers[ready].name);
+    }
 
-            status = 1;
+    // Is parcaciklari baslamadan once calisma bilgileri hazirlanir
+    for (int i = 0; i < config.thread_count; i++)
+    {
+        const ThreadSpec *t = &config.threads[i];
+        workers[i] = (WorkerConfig){
+            t->id,
+            t->input >= 0 ? &buffers[t->input] : NULL,
+            t->output >= 0 ? &buffers[t->output] : NULL,
+            t->interval_ms};
+
+        if (t->lock_first >= 0)
+            deadlock_set_injection(t->id,
+                                   buffers[t->lock_first].monitor_id,
+                                   buffers[t->lock_second].monitor_id);
+    }
+
+    print_config(&config);
+
+    if (monitor_start(options.recover) != 0)
+    {
+        fprintf(stderr, "Izleyici baslatilamadi\n");
+        status = EXIT_FAILURE;
+        goto cleanup;
+    }
+
+    double start = now_seconds();
+    double cpu_start = cpu_seconds();
+
+    for (; created < config.thread_count; created++)
+    {
+        // Girisi olmayan uretici, girisi olan tuketicidir
+        void *(*function)(void *) =
+            config.threads[created].input < 0 ? producer : consumer;
+
+        if (pthread_create(&threads[created], NULL, function,
+                           &workers[created]) != 0)
+        {
+            fprintf(stderr, "Thread olusturulamadi: %s\n",
+                    workers[created].id);
+            status = EXIT_FAILURE;
             break;
         }
-
-        created++;
     }
 
-    // Sistem belirtilen sure boyunca calisir
-    if (status == 0)
-    {
-        sleep_ms(duration_seconds * 1000);
+    if (status == EXIT_SUCCESS)
+        sleep_ms(config.duration_seconds * 1000);
 
-        printf("\nCalisma suresi doldu!\n");
-    }
+    double elapsed = now_seconds() - start;
+    double cpu_used = cpu_seconds() - cpu_start;
 
-    printf("Thread'ler durduruluyor...\n");
+    printf("\nThread'ler durduruluyor...\n");
 
-    // Once izleyiciyi durdur (tamponlar kapatilmadan ONCE cagrilmali)
+    // Sira onemli: once izleyici durur, sonra tamponlar kapatilir
     monitor_stop();
-
-    // Tamponlari kapat ve bekleyenleri uyandir
-    buffer_close(&bufferA);
-    buffer_close(&bufferB);
-
-    // Olusturulan tum thread'lerin bitmesini bekle
+    for (int i = 0; i < ready; i++)
+        buffer_close(&buffers[i]);
     for (int i = 0; i < created; i++)
-    {
         pthread_join(threads[i], NULL);
+
+    if (status == EXIT_SUCCESS)
+    {
+        printf("\n========== SON DURUM ==========\n");
+        for (int i = 0; i < ready; i++)
+            printf("%s tamponunda kalan veri: %d/%d\n",
+                   config.buffers[i].name, buffers[i].count,
+                   buffers[i].capacity);
+
+        monitor_print_report(elapsed);
+
+        PerformanceResult result = performance_collect(elapsed, cpu_used);
+        performance_print(&result);
+        if (options.csv_path != NULL &&
+            performance_append_csv(options.csv_path, label, &result) != 0)
+            status = EXIT_FAILURE;
     }
 
-    // Son tampon durumlarini goster
-    printf("\n========== SON DURUM ==========\n");
-
-    printf("A tamponunda kalan veri: %d/%d\n",
-           bufferA.count, bufferA.capacity);
-
-    printf("B tamponunda kalan veri: %d/%d\n",
-           bufferB.count, bufferB.capacity);
-
-    // Izleme raporunu yazdir ve log dosyasini kapat
-    monitor_print_report(duration_seconds);
+cleanup:
     log_close();
-
-    // Kullanilan kaynaklari temizle
-    buffer_destroy(&bufferA);
-    buffer_destroy(&bufferB);
-
-    if (status == 0)
-        printf("Program basariyla tamamlandi.\n");
-
+    for (int i = 0; i < ready; i++)
+        buffer_destroy(&buffers[i]);
     return status;
 }

@@ -1,0 +1,39 @@
+Sistem baslatiliyor. Calisma suresi: 60 saniye
+  Tampon A, kapasite 6
+  P1   P1 -> A  (10 ms)
+  P2   P2 -> A  (10 ms)
+  C1   A -> C1  (10 ms)
+  C2   A -> C2  (10 ms)
+
+
+Thread'ler durduruluyor...
+[C2] Durduruldu. Toplam tuketim: 5906 | Toplam uretim: 0
+[P1] Durduruldu. Toplam uretim: 5906
+[C1] Durduruldu. Toplam tuketim: 5906 | Toplam uretim: 0
+[P2] Durduruldu. Toplam uretim: 5906
+
+========== SON DURUM ==========
+A tamponunda kalan veri: 0/6
+
+========== IZLEME RAPORU ==========
+Thread    uretim   tuketim  mutex bek.(s) tampon bek.(s)
+P1          5906         0          0.001          0.000
+P2          5906         0          0.001          0.000
+C1             0      5906          0.001          0.085
+C2             0      5906          0.000          0.088
+Mutex A cekisme sayisi: 203
+Toplam uretim: 11812 | Toplam tuketim: 11812
+Verim: 196.9 tuketim/sn
+Ortalama bekleme: 0.02 ms
+Is parcacigi basina ortalama bloke suresi: 0.04 s
+Kilitlenme sayisi: 0 (0.00 /sn) | Kurtarma: 0
+
+========== PERFORMANS ANALIZI ==========
+Olculen sure                  : 60.00 s
+Uretilen / tuketilen oge      : 11812 / 11812
+Verim (throughput)            : 196.9 oge/s
+Ortalama bekleme suresi       : 0.02 ms
+Ort. bloke suresi (thread)    : 0.04 s (%0.1)
+Toplam mutex / tampon bekleme : 0.00 s / 0.17 s
+CPU kullanimi (tek cekirdek)  : %0.5
+Kilitlenme sikligi            : 0 (0.00 /s)
